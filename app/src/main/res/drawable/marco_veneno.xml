@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp" android:height="80dp"
+    android:viewportWidth="80" android:viewportHeight="80">
+    <path android:fillColor="#1B5E20"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z"/>
+    <path android:fillColor="#76FF03"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z M40,10 A30,30 0 1,0 40.01,10 Z"/>
+    <!-- Burbujas de veneno -->
+    <path android:fillColor="#CCFF90"
+        android:pathData="M30,5 A3,3 0 1,1 29.99,5 Z"/>
+    <path android:fillColor="#CCFF90"
+        android:pathData="M50,5 A2,2 0 1,1 49.99,5 Z"/>
+    <path android:fillColor="#CCFF90"
+        android:pathData="M72,30 A3,3 0 1,1 71.99,30 Z"/>
+    <path android:fillColor="#CCFF90"
+        android:pathData="M72,50 A2,2 0 1,1 71.99,50 Z"/>
+    <path android:fillColor="#CCFF90"
+        android:pathData="M8,30 A2,2 0 1,1 7.99,30 Z"/>
+    <path android:fillColor="#CCFF90"
+        android:pathData="M8,50 A3,3 0 1,1 7.99,50 Z"/>
+    <path android:fillColor="#CCFF90"
+        android:pathData="M30,74 A2,2 0 1,1 29.99,74 Z"/>
+    <path android:fillColor="#CCFF90"
+        android:pathData="M50,74 A3,3 0 1,1 49.99,74 Z"/>
+    <path android:fillColor="#1B5E20"
+        android:pathData="M40,14 A26,26 0 1,1 39.99,14 Z"/>
+</vector>

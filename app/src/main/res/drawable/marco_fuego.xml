@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp" android:height="80dp"
+    android:viewportWidth="80" android:viewportHeight="80">
+    <!-- Fondo oscuro -->
+    <path android:fillColor="#4A148C"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z"/>
+    <!-- Borde exterior fuego -->
+    <path android:fillColor="#FF6D00"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z M40,10 A30,30 0 1,0 40.01,10 Z"/>
+    <!-- Llamas decorativas -->
+    <path android:fillColor="#FF9100"
+        android:pathData="M40,4 C36,8 32,6 34,2 C30,5 28,10 32,12 C28,12 26,8 28,4 C22,10 24,18 30,18 C26,20 24,16 26,12 C20,18 22,28 30,28"/>
+    <path android:fillColor="#FFAB00"
+        android:pathData="M40,4 C44,8 48,6 46,2 C50,5 52,10 48,12 C52,12 54,8 52,4 C58,10 56,18 50,18 C54,20 56,16 54,12 C60,18 58,28 50,28"/>
+    <!-- Interior transparente para mostrar el avatar -->
+    <path android:fillColor="#4A148C"
+        android:pathData="M40,14 A26,26 0 1,1 39.99,14 Z"/>
+</vector>

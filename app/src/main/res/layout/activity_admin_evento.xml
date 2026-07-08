@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#111111">
+
+    <!-- Cabecera -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#1A1A1A"
+        android:padding="12dp">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdminAtras"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="← Volver"
+            android:textSize="13sp"
+            app:backgroundTint="#1F6B3B"
+            app:cornerRadius="8dp"
+            android:layout_marginEnd="12dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Misión de Evento"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Contenido scrollable -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Crea una misión especial que se asignará a todos los usuarios activos."
+                android:textColor="#AAAAAA"
+                android:textSize="13sp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Tipo de misión -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tipo de misión" android:textColor="#FFFFFF"
+                android:textSize="14sp" android:layout_marginBottom="6dp"/>
+            <Spinner
+                android:id="@+id/spinnerTipoEvento"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginBottom="14dp"
+                android:padding="8dp"
+                android:popupBackground="#2A2A2A"/>
+
+            <!-- Título -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Título del evento" android:textColor="#FFFFFF"
+                android:textSize="14sp" android:layout_marginBottom="6dp"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:boxBackgroundColor="#1E1E1E" app:boxStrokeColor="#1F6B3B"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEventoTitulo"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:hint="Ej: Reto del Día del Medio Ambiente"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <!-- Descripción -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Descripción del evento" android:textColor="#FFFFFF"
+                android:textSize="14sp" android:layout_marginBottom="6dp"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:boxBackgroundColor="#1E1E1E" app:boxStrokeColor="#1F6B3B"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEventoDescripcion"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:hint="Describe el reto del evento"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Objetivo -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Objetivo (metros p/ASCENSO · pasos p/RECORRIDO · pasos x tramo p/CARDINAL)"
+                android:textColor="#FFFFFF" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:boxBackgroundColor="#1E1E1E" app:boxStrokeColor="#1F6B3B"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEventoObjetivo"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF" android:inputType="numberDecimal"
+                    android:hint="Ej: 500"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- XP -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="XP de recompensa" android:textColor="#FFFFFF"
+                android:textSize="14sp" android:layout_marginBottom="6dp"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:boxBackgroundColor="#1E1E1E" app:boxStrokeColor="#1F6B3B"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEventoXP"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF" android:inputType="number"
+                    android:hint="Ej: 2000"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Botón crear -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCrearEvento"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:text="Crear misión de evento para todos"
+                android:textSize="14sp"
+                app:backgroundTint="#1F6B3B" app:cornerRadius="12dp"/>
+
+            <TextView
+                android:id="@+id/txtEventoEstado"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="" android:textColor="#43A047"
+                android:textSize="13sp" android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

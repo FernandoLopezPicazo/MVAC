@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <!-- Separador entre ítems (excepto el primero — controlado por Java) -->
+    <View
+        android:id="@+id/separador"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#2A2A2A"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone"/>
+
+    <!-- Fila principal: icono + contenido -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Icono de la misión (gris, estilo nav bar) -->
+        <ImageView
+            android:id="@+id/iconMision"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@android:drawable/ic_menu_compass"
+            android:contentDescription="Misión"
+            app:tint="#AAAAAA"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Contenido -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Título + XP en la misma fila -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="2dp">
+
+                <TextView
+                    android:id="@+id/txtMisionTitulo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Camina 5000 pasos"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/txtMisionXP"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+500 XP"
+                    android:textColor="#FFB300"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <!-- Descripción corta -->
+            <TextView
+                android:id="@+id/txtMisionDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Completa 5000 pasos hoy"
+                android:textColor="#888888"
+                android:textSize="12sp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Barra de progreso + porcentaje -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+
+                <ProgressBar
+                    android:id="@+id/progressMision"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="0dp"
+                    android:layout_height="6dp"
+                    android:layout_weight="1"
+                    android:max="100"
+                    android:progress="0"
+                    android:progressTint="#1E88E5"
+                    android:layout_marginEnd="8dp"/>
+
+                <TextView
+                    android:id="@+id/txtMisionPorcentaje"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="0%"
+                    android:textColor="#666666"
+                    android:textSize="11sp"
+                    android:gravity="end"/>
+            </LinearLayout>
+
+            <!-- Progreso detallado -->
+            <TextView
+                android:id="@+id/txtMisionProgreso"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 / 5000 pasos"
+                android:textColor="#555555"
+                android:textSize="11sp"/>
+
+            <!-- Badge completada -->
+            <TextView
+                android:id="@+id/txtMisionCompletada"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓ Completada"
+                android:textColor="#43A047"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

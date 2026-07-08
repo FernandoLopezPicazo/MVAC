@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp" android:height="80dp"
+    android:viewportWidth="80" android:viewportHeight="80">
+    <path android:fillColor="#4527A0"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z"/>
+    <!-- Sombrero de mago -->
+    <path android:fillColor="#1A237E"
+        android:pathData="M24,50 L40,16 L56,50 Z"/>
+    <path android:fillColor="#311B92"
+        android:pathData="M20,50 L60,50 L60,56 L20,56 Z"/>
+    <!-- Estrella -->
+    <path android:fillColor="#FFD740"
+        android:pathData="M40,22 L41.5,27 L46,27 L42.5,30 L44,35 L40,32 L36,35 L37.5,30 L34,27 L38.5,27 Z"/>
+    <!-- Bola mágica -->
+    <path android:fillColor="#7C4DFF"
+        android:pathData="M40,58 A8,8 0 1,1 39.99,58 Z"/>
+    <path android:fillColor="#B388FF"
+        android:pathData="M37,56 A3,3 0 1,1 36.99,56 Z"/>
+</vector>

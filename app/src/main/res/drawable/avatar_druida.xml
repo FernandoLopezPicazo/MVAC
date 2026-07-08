@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp" android:height="80dp"
+    android:viewportWidth="80" android:viewportHeight="80">
+    <path android:fillColor="#1B5E20"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z"/>
+    <!-- Árbol/hoja estilizada -->
+    <path android:fillColor="#795548"
+        android:pathData="M37,55 L43,55 L42,35 L38,35 Z"/>
+    <path android:fillColor="#4CAF50"
+        android:pathData="M40,14 C28,14 20,24 24,34 C20,32 16,36 20,40 C16,40 16,46 22,46 C20,52 26,56 32,54 L40,54 L48,54 C54,56 60,52 58,46 C64,46 64,40 60,40 C64,36 60,32 56,34 C60,24 52,14 40,14 Z"/>
+    <!-- Detalle hojas -->
+    <path android:fillColor="#66BB6A"
+        android:pathData="M40,18 C32,22 28,30 32,36 C28,36 26,40 30,42 C28,46 32,50 36,48 L40,48 L44,48 C48,50 52,46 50,42 C54,40 52,36 48,36 C52,30 48,22 40,18 Z"/>
+</vector>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#1E1E1E">
+
+    <!-- Emoji nivel -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⭐"
+        android:textSize="52sp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/txtDialogoTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¡Nivel alcanzado!"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Nivel nuevo -->
+    <TextView
+        android:id="@+id/txtDialogoNivel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nivel 5"
+        android:textColor="#1E88E5"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- XP ganado -->
+    <TextView
+        android:id="@+id/txtDialogoXP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+500 XP ganados"
+        android:textColor="#AAAAAA"
+        android:textSize="15sp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- XP total -->
+    <TextView
+        android:id="@+id/txtDialogoXPTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total: 2500 XP"
+        android:textColor="#666666"
+        android:textSize="13sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Barra de progreso al siguiente nivel -->
+    <TextView
+        android:id="@+id/txtDialogoSiguiente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Siguiente nivel: 4000 XP restantes"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"
+        android:layout_marginBottom="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressNivel"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:max="100"
+        android:progress="30"
+        android:progressTint="#1E88E5"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Botón cerrar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDialogoCerrar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="¡Genial!"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#1E88E5"
+        app:cornerRadius="12dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto"/>
+
+</LinearLayout>

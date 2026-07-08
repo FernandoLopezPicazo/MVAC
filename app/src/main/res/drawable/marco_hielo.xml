@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp" android:height="80dp"
+    android:viewportWidth="80" android:viewportHeight="80">
+    <path android:fillColor="#0D47A1"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z"/>
+    <!-- Borde hielo -->
+    <path android:fillColor="#80D8FF"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z M40,10 A30,30 0 1,0 40.01,10 Z"/>
+    <!-- Cristales de hielo -->
+    <path android:fillColor="#B3E5FC" android:strokeColor="#E1F5FE" android:strokeWidth="0.5"
+        android:pathData="M40,2 L42,8 L40,6 L38,8 Z"/>
+    <path android:fillColor="#B3E5FC"
+        android:pathData="M58,14 L54,18 L56,16 L52,18 Z"/>
+    <path android:fillColor="#B3E5FC"
+        android:pathData="M22,14 L26,18 L24,16 L28,18 Z"/>
+    <path android:fillColor="#B3E5FC"
+        android:pathData="M40,78 L42,72 L40,74 L38,72 Z"/>
+    <path android:fillColor="#B3E5FC"
+        android:pathData="M70,40 L64,38 L66,40 L64,42 Z"/>
+    <path android:fillColor="#B3E5FC"
+        android:pathData="M10,40 L16,38 L14,40 L16,42 Z"/>
+    <!-- Interior -->
+    <path android:fillColor="#0D47A1"
+        android:pathData="M40,14 A26,26 0 1,1 39.99,14 Z"/>
+</vector>

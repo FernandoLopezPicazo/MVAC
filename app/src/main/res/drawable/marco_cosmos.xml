@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp" android:height="80dp"
+    android:viewportWidth="80" android:viewportHeight="80">
+    <path android:fillColor="#0D0D0D"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z"/>
+    <path android:fillColor="#E040FB"
+        android:pathData="M40,2 A38,38 0 1,1 39.99,2 Z M40,10 A30,30 0 1,0 40.01,10 Z"/>
+    <!-- Estrellas -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M40,3 A1,1 0 1,1 39.99,3 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M55,6 A1.5,1.5 0 1,1 54.99,6 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M25,6 A1,1 0 1,1 24.99,6 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M68,20 A1.5,1.5 0 1,1 67.99,20 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M12,20 A1,1 0 1,1 11.99,20 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M72,40 A1,1 0 1,1 71.99,40 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M8,40 A1.5,1.5 0 1,1 7.99,40 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M68,60 A1,1 0 1,1 67.99,60 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M12,60 A1.5,1.5 0 1,1 11.99,60 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M55,74 A1,1 0 1,1 54.99,74 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M25,74 A1.5,1.5 0 1,1 24.99,74 Z"/>
+    <path android:fillColor="#0D0D0D"
+        android:pathData="M40,14 A26,26 0 1,1 39.99,14 Z"/>
+</vector>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111111">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Editar perfil"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- DATOS PERSONALES -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DATOS PERSONALES"
+            android:textColor="#1E88E5"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Nombre -->
+        <TextView style="@style/LabelStyle" android:text="Nombre"/>
+        <EditText
+            android:id="@+id/etNombre"
+            style="@style/InputStyle"
+            android:hint="Tu nombre"
+            android:inputType="textPersonName"/>
+
+        <!-- Apellido -->
+        <TextView style="@style/LabelStyle" android:text="Apellido"/>
+        <EditText
+            android:id="@+id/etApellido"
+            style="@style/InputStyle"
+            android:hint="Tu apellido"
+            android:inputType="textPersonName"/>
+
+        <!-- Ciudad -->
+        <TextView style="@style/LabelStyle" android:text="Ciudad de residencia"/>
+        <EditText
+            android:id="@+id/etCiudad"
+            style="@style/InputStyle"
+            android:hint="Tu ciudad"
+            android:inputType="text"/>
+
+        <!-- DATOS FÍSICOS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DATOS FÍSICOS"
+            android:textColor="#1E88E5"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Edad -->
+        <TextView style="@style/LabelStyle" android:text="Edad"/>
+        <EditText
+            android:id="@+id/etEdad"
+            style="@style/InputStyle"
+            android:hint="Años"
+            android:inputType="number"/>
+
+        <!-- Peso -->
+        <TextView style="@style/LabelStyle" android:text="Peso (kg)"/>
+        <EditText
+            android:id="@+id/etPeso"
+            style="@style/InputStyle"
+            android:hint="Ej: 72.5"
+            android:inputType="numberDecimal"/>
+
+        <!-- Aviso si faltan datos -->
+        <TextView
+            android:id="@+id/txtAvisoPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚠️ Añade tu peso y edad para calcular las calorías con precisión. Sin estos datos se usarán 70 kg por defecto."
+            android:textColor="#FFB300"
+            android:textSize="13sp"
+            android:visibility="gone"
+            android:background="#2A2000"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Altura -->
+        <TextView style="@style/LabelStyle" android:text="Altura (cm)"/>
+        <EditText
+            android:id="@+id/etAltura"
+            style="@style/InputStyle"
+            android:hint="Ej: 175"
+            android:inputType="number"/>
+
+        <!-- Recordatorio diario -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recordatorio diario"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Switch activar/desactivar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#1E1E1E"
+            android:padding="14dp"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Activar recordatorio"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"/>
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchRecordatorio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Botón editar hora — siempre visible, muestra la hora actual -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEditarHora"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="🕐 Editar hora: 18:00"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#1565C0"
+            app:cornerRadius="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Botón guardar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGuardarPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Guardar cambios"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#1E88E5"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

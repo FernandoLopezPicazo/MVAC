@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/barraNavegacion"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:orientation="horizontal"
+    android:background="#1A1A1A"
+    android:elevation="8dp">
+
+    <!-- Inicio -->
+    <LinearLayout
+        android:id="@+id/navInicio"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+        <ImageView
+            android:id="@+id/iconNavInicio"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_compass"
+            android:contentDescription="Inicio"
+            app:tint="#AAAAAA"/>
+        <TextView
+            android:id="@+id/txtNavInicio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Inicio"
+            android:textColor="#AAAAAA"
+            android:textSize="10sp"/>
+    </LinearLayout>
+
+    <!-- Misiones -->
+    <LinearLayout
+        android:id="@+id/navMisiones"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+        <ImageView
+            android:id="@+id/iconNavMisiones"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_agenda"
+            android:contentDescription="Misiones"
+            app:tint="#AAAAAA"/>
+        <TextView
+            android:id="@+id/txtNavMisiones"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Misiones"
+            android:textColor="#AAAAAA"
+            android:textSize="10sp"/>
+    </LinearLayout>
+
+    <!-- Recorrido -->
+    <LinearLayout
+        android:id="@+id/navRecorrido"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+        <ImageView
+            android:id="@+id/iconNavRecorrido"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_mapmode"
+            android:contentDescription="Recorrido"
+            app:tint="#AAAAAA"/>
+        <TextView
+            android:id="@+id/txtNavRecorrido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recorrido"
+            android:textColor="#AAAAAA"
+            android:textSize="10sp"/>
+    </LinearLayout>
+
+    <!-- Tienda -->
+    <LinearLayout
+        android:id="@+id/navTienda"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+        <ImageView
+            android:id="@+id/iconNavTienda"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:contentDescription="Tienda"
+            app:tint="#AAAAAA"/>
+        <TextView
+            android:id="@+id/txtNavTienda"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tienda"
+            android:textColor="#AAAAAA"
+            android:textSize="10sp"/>
+    </LinearLayout>
+
+    <!-- Perfil -->
+    <LinearLayout
+        android:id="@+id/navPerfil"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+        <ImageView
+            android:id="@+id/iconNavPerfil"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_myplaces"
+            android:contentDescription="Perfil"
+            app:tint="#AAAAAA"/>
+        <TextView
+            android:id="@+id/txtNavPerfil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Perfil"
+            android:textColor="#AAAAAA"
+            android:textSize="10sp"/>
+    </LinearLayout>
+
+</LinearLayout>
