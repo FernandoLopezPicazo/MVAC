@@ -41,4 +41,4 @@ tiempo real, desarrollada como **Trabajo de Fin de Grado (TFG)**.
 
 ## 👤 Autor
 
-**Fernando López-Picazo Torres** — flopezpicazo@gmail.com
+**Fernando López-Picazo Torres** — flopezpicazotorres@gmail.com
